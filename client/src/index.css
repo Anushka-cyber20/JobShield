@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #090c0f;
+    color: #e6edf3;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .panel-card {
+    @apply rounded-2xl border border-white/[0.08] bg-[#12161C] shadow-panel;
+  }
+
+  .panel-card-hover {
+    @apply panel-card transition-all duration-200 hover:border-white/[0.16] hover:bg-[#151A22];
+  }
+
+  .btn-lime {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#D2FF28] px-5 py-3 font-semibold text-[#090C0F] transition-all duration-150 hover:bg-[#C4F01E] active:scale-[0.99] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/[0.1] bg-[#171C24] px-4 py-2.5 text-sm font-medium text-slate-200 transition-all duration-150 hover:border-white/[0.2] hover:bg-[#1E242E] active:scale-[0.99];
+  }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0e12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(210, 255, 40, 0.45);
+}
